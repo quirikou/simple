@@ -1,0 +1,140 @@
+body {
+    width: 100%;    
+}
+
+div {
+    border: 1px;
+    border-color: black;
+    border-style: solid;
+    border-radius: 5px;
+}
+
+.lateral, .media, .central {
+    display: inline-block;
+}
+
+.lateral {
+    width: 14%;
+    height: 650px;
+}
+
+.central {
+    /* es el que contiene al cont_centro y al cubo */
+    width: 68%;
+    height: 650px;
+    border-color:darkred;
+    border-style:none;
+    /* padding-top: 5px; levanta el marco hacia arriba */
+}
+
+.cont_centro {
+    /* es el que contiene los dos cubos centrales (.media) */
+    position: relative;
+    width: 98%;
+    margin: 7px;
+    height: 210px;
+    border-color: green;
+    border-style: solid; 
+    background-color: goldenrod;
+    float: left;
+}
+
+.mediaIzq, .mediaDer {
+    width: 48%;
+    height: 150px;
+    float:left;
+}
+
+.mediaIzq {
+margin: 4px 5px 4px auto;
+}
+
+.mediaDer {
+margin: 4px auto 4px 5px;
+}
+/*¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨*/
+/*****   CUADRO SUPERIOR   *****/
+.cont_centro_tercios {
+    /* es el que contiene los dos cubos centrales (.media) */
+    position: relative;
+    width: 98%;
+    height: 210px;   
+    margin: 7px;
+
+    border-color: lightseagreen;
+    border-style: solid; 
+    float: left;
+    display: flex;
+    justify-content: center; /* Centers horizontally */
+    align-items: top;     /* Optional: Centers vertically */
+}
+
+.tercioIzq, .tercioCen, .tercioDer {
+    margin-top: 7px;
+    width: 30%;
+    height: 150px;
+    background-color: lightcoral;    
+}
+
+/* .tercioIzq {
+margin: 0px 5px 0px auto;
+} */
+
+.tercioCen {
+margin: 7px 5px 0px 5px;
+}
+
+/* .tercioDer {
+margin: 0px auto 0px 5px;
+} */
+
+.cubo {
+    text-align: center;
+    position: relative;
+    width: 98%;
+    height: 210px;   
+    margin: 7px;
+    float: left;
+    background-color: aquamarine;
+}
+
+.cubito {
+    margin: 3px;
+    display: inline-block; /* Makes the div behave like inline content */
+    width: 22%;
+    height: 150px;
+    background-color: lightgreen;    
+}
+
+/**  TAMAÑO MINIMO Y MAXIMO DE PANTALLA  **/
+/* Estilos para pantallas con un ancho mínimo de 768px */
+@media (min-width: 768px) {
+  body {
+    background-color: lightblue;
+  }
+}
+
+/* Estilos para pantallas con un ancho máximo de 480px */
+@media (max-width: 580px) {
+  body {
+    background-color: lightcoral;
+  }
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    width:  100%; /*600px; */
+    height: 600px;
+    margin: 10px auto;
+    gap: 10px;
+}
+.box {
+    background: #e0e0e0;
+    border: 1px solid #999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+}

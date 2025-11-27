@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="lateral"></div>
+    <div class="central">
+      <div class="cont_centro_tercios">
+        <div id="vibrateBox" class="tercioIzq" onclick="vibrateDiv('vibrateBox')"></div>
+        <div class="tercioCen">Contenedor:<br/>display: flex;<br/>justify-content: center;<br/>(la opcion mas estable)<br/><br/>cubitos: No tienen configuración</div>
+        <div id="vibrateBox2" class="tercioDer" onclick="vibrateDiv('vibrateBox2')"></div>        
+      </div>
+     <div class="cont_centro">
+        <div class="mediaIzq"></div>
+        <div class="mediaDer"></div>
+      </div>
+      <div class="cubo">
+        <div class="cubito" onclick="sixCubitos()"></div>
+        <div class="cubito"></div>
+        <div class="cubito"></div>
+        <div class="cubito"></div>
+      </div>
+    </div>
+    <div class="lateral" id="square" style=" background:#ccc;"></div>
+<!-- Add this to your HTML file -->
+
+<script>
+    const square = document.getElementById('square');
+    square.addEventListener('mouseenter', () => {
+        square.style.background = 'blue';
+    });
+    square.addEventListener('mouseleave', () => {
+        square.style.background = '#ccc';
+    });
+</script>    
+    <script src="vibra.js"></script>
+    <script src="script.js"></script>       
+  </body>
+</html>
